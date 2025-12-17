@@ -1,0 +1,20 @@
+{
+  "expo": {
+    "name": "Roomie",
+    "slug": "roomie-frontend",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.anonymous.roomiefrontend"
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
